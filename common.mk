@@ -82,6 +82,7 @@ PRODUCT_PACKAGES += \
     libdynamicsprocessingaidl \
     libhfp_pal \
     libloudnessenhanceraidl \
+    libmcs \
     libmediautils_vendor.vendor \
     libmemunreachable.vendor \
     libpal_sounddose \
