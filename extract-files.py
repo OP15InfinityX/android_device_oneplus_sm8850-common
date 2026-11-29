@@ -108,6 +108,8 @@ def blob_fixup_wfd_consumer_abi_guard(ctx, file, file_path, *args, **kwargs):
 
 
 blob_fixups: blob_fixups_user_type = {
+    'odm/bin/hw/vendor.oplus.hardware.esim@1.0-service': blob_fixup()
+        .add_needed('libshims_esim.oplus.so'),
     'vendor/etc/perf/perfboostsconfig.xml': blob_fixup()
         .patch_file('patches/perfboostsconfig.xml.patch'),
     'vendor/etc/perf/perfconfigstore.xml': blob_fixup()
