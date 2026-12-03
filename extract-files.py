@@ -115,7 +115,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/perf/perfconfigstore.xml': blob_fixup()
         .patch_file('patches/perfconfigstore.xml.patch'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
-        .regex_replace(r'sensors\.qsh\.so', 'sensors.fusionlight.so'),
+        .regex_replace(r'sensors\.qsh\.so', 'sensors.oplus.so'),
     'product/app/ConsumerIRApp/ConsumerIRApp.apk': blob_fixup()
         .call(blob_fixup_coui_unpack_sources)
         .call(blob_fixup_coui_material_capabilities)
